@@ -1,0 +1,129 @@
+/* ===== GERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0a0a0a, #050505);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.titulo {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+.btn-start {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: #00ff88;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-start:hover {
+  background: #00ffaa;
+  transform: scale(1.05);
+}
+.btn-start:active{
+  transform: scale3d(0.98);
+  transition: all 0.5s ease;
+}
+
+.pontuacao {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+/* ===== CANVAS ===== */
+main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+canvas {
+  background: #111;
+  border: 3px solid #00ff88;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00ff88;
+  max-width: 100%;
+}
+
+/* ===== CONTROLES MOBILE ===== */
+.controles-mobile {
+  margin-top: 25px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.linha-meio {
+  display: flex;
+  gap: 12px;
+}
+
+.btn.set {
+  background: #222;
+  color: #00ff88;
+  font-size: 1.7rem;
+  padding: 12px 20px;
+  border: 2px solid #00ff88;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.btn.set:active {
+  background: #00ff88;
+  color: #000;
+  transform: scale(0.9);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  margin-top: 25px;
+  padding: 10px;
+  text-align: center;
+  color: #00ff88;
+  font-size: 0.90rem;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.footer:hover {
+  opacity: 1;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 600px) {
+  .controles-mobile {
+    display: flex;
+  }
+
+  canvas {
+    width: 95vw;
+    height: 95vw;
+  }
+}

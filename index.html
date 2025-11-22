@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1 class="titulo">Snake Game</h1>
+    <button id="começarJogo" class="btn-start">Começar</button>
+    <p id="pontuacao" class="pontuacao">Pontos: 0</p>
+  </header>
+
+  <main class="main">
+    <canvas id="cenario" width="400" height="400"></canvas>
+  </main>
+
+  <!-- Controles mobile -->
+  <div class="controles-mobile">
+    <button class="btn set" data-move="up">▲</button>
+    <div class="linha-meio">
+      <button class="btn set" data-move="left">◀</button>
+      <button class="btn set" data-move="down">▼</button>
+      <button class="btn set" data-move="right">▶</button>
+    </div>
+  </div>
+  <footer class="footer">
+    <p>Snake Game © 2025 — Criado por Victor Hugo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
